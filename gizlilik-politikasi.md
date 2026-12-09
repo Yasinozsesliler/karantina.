@@ -8,7 +8,7 @@ Karantina: Son Bölge ("oyun") kişisel veri toplamaz. Oyun ilerlemesi yalnızca
 - **Satın almalar:** Uygulama içi satın almalar Google Play üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz; Google'ın gizlilik politikası geçerlidir.
 - **Reklamlar:** Şu anki sürümde reklam yoktur. Reklam eklenirse bu politika önceden güncellenir.
 - **Çocuklar:** Oyun 13 yaş altına yönelik değildir.
-- **İletişim:** yasinozsesiler2231@gmail.com
+- **İletişim:** yasinozsesliler2231@gmail.com
 
 Bu politikada değişiklik olursa bu sayfa güncellenir.
 
