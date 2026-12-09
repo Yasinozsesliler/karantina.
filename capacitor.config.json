@@ -1,0 +1,26 @@
+{
+  "appId": "com.yasinozsesliler.karantina",
+  "appName": "Karantina: Son Bölge",
+  "webDir": "www",
+  "backgroundColor": "#080607",
+  "android": {
+    "backgroundColor": "#080607",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#080607",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DARK",
+      "backgroundColor": "#00000000"
+    }
+  }
+}
