@@ -57,7 +57,11 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug
-          if [ -n "$KEYSTORE_FILE" ]; then ./gradlew bundleRelease; fi
+          if [ -n "$KEYSTORE_FILE" ]; then
+            ./gradlew bundleRelease
+            V=$(node -p "require('../package.json').version")
+            mv app/build/outputs/bundle/release/*.aab "app/build/outputs/bundle/release/karantina-$V-build${{ github.run_number }}.aab"
+          fi
 
       - name: Test APK'sı (telefona doğrudan kurulur)
         uses: actions/upload-artifact@v4
